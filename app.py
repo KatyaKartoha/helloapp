@@ -1,6 +1,6 @@
 def say_hello():
     """Функция выводит приветствие на консоль."""
-    print("hello")
+    print("hello everyone")
 
 
 def greet_white():
